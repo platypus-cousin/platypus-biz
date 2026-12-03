@@ -60,13 +60,13 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--tape);outline-offse
 @media(max-width:1000px){.reasons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.reasons{grid-template-columns:1fr}}
 /* 7 outputs */
-.seven{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:22px}
+.seven{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;margin-top:22px}
 .tile{border-radius:14px;padding:14px 10px;text-align:center;font-weight:700;font-size:14px;line-height:1.3;color:#fff}
 .tile b{display:block;font-size:18px;margin-bottom:4px}
 .tile.l{background:var(--deep)}.tile.s{background:var(--brown)}.tile.b{background:var(--tape);color:#231b17}
 .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:14px;font-weight:700}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:4px;margin-right:6px;vertical-align:-2px}
-@media(max-width:820px){.seven{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1100px){.seven{grid-template-columns:repeat(5,minmax(0,1fr))}}@media(max-width:820px){.seven{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* uniform example frame */
 .frame{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--frame)}
 .frame>img{width:100%;height:100%;object-fit:contain}
@@ -215,8 +215,8 @@ footer img{width:180px}footer .links a{color:var(--ink)}
 <section class="view" id="v-home">
 <div class="band hero"><div class="wrap">
 <div>
-<h1>拍一次，<br>曝光 <em>7 次</em>。</h1>
-<p class="lead">2 天出腳本・7 天交片・5 大平台同步上架。</p>
+<h1>拍一次，<br>曝光 <em>10 次</em>。</h1>
+<p class="lead">2 天出腳本・7 天交片・8 大平台同步上架。</p>
 <div class="cta"><a class="btn y" href="#plans">看方案與報價</a><a class="btn o" href="#channel">看頻道數據</a></div>
 </div>
 <div class="heroimg"><img src="img/m/cheer.webp" alt="鴨嘴獸表哥吉祥物">
@@ -228,7 +228,7 @@ footer img{width:180px}footer .links a{color:var(--ink)}
 <div class="reasons">
 <div class="reason"><img class="rm" src="img/m/drive.webp" alt=""><span class="k">2+7 天</span><h3>比別人快</h3><p>收到商品 2 天出腳本，確認後 7 天交片。</p></div>
 <div class="reason"><img class="rm" src="img/m/boxopen.webp" alt=""><span class="k">3 合 1</span><h3>長片＋短片＋文章</h3><p>開箱長片之外，精華短片、SEO 文章一起給。</p></div>
-<div class="reason"><img class="rm" src="img/m/spot.webp" alt=""><span class="k">7 個</span><h3>拍一次曝光 7 次</h3><p>長片 ×2、短片 ×4、文章 ×1。</p></div>
+<div class="reason"><img class="rm" src="img/m/spot.webp" alt=""><span class="k">10 個</span><h3>拍一次曝光 10 次</h3><p>長片 ×2、短片 ×7、文章 ×1。</p></div>
 <div class="reason"><img class="rm" src="img/m/phone.webp" alt=""><span class="k">每天</span><h3>每天回留言</h3><p>你想強調的重點，優先回。</p></div>
 <div class="reason"><img class="rm" src="img/m/laptop.webp" alt=""><span class="k">海巡</span><h3>主動找客人</h3><p>別人的問題，變成你的曝光。</p></div>
 </div>
@@ -241,10 +241,10 @@ footer img{width:180px}footer .links a{color:var(--ink)}
 </div></div>
 
 <div class="band soft"><div class="wrap">
-<div class="hrow"><h2>開箱長片方案，一次拿到 7 個內容</h2><img src="img/m/parcel.webp" alt=""></div>
+<div class="hrow"><h2>開箱長片方案，一次拿到 10 個內容</h2><img src="img/m/parcel.webp" alt=""></div>
 <div class="seven">
 <div class="tile l"><b>長片</b>YouTube</div><div class="tile l"><b>長片</b>Facebook</div>
-<div class="tile s"><b>短片</b>YouTube Shorts</div><div class="tile s"><b>短片</b>Facebook Reels</div><div class="tile s"><b>短片</b>Instagram</div><div class="tile s"><b>短片</b>Threads</div>
+<div class="tile s"><b>短片</b>YouTube Shorts</div><div class="tile s"><b>短片</b>Facebook Reels</div><div class="tile s"><b>短片</b>Instagram</div><div class="tile s"><b>短片</b>Threads</div><div class="tile s"><b>短片</b>Dcard</div><div class="tile s"><b>短片</b>TikTok</div><div class="tile s"><b>短片</b>X</div>
 <div class="tile b"><b>文章</b>Blog SEO</div>
 </div>
 <div class="legend"><span><i style="background:var(--deep)"></i>7～11 分鐘開箱長片</span><span><i style="background:var(--brown)"></i>60 秒精華直式短片</span><span><i style="background:var(--tape)"></i>部落格文章＋導購按鈕</span></div>
@@ -369,7 +369,7 @@ const SVC=[
  links:[['▶ 範例長片','https://youtu.be/hNGKPri3HOQ'],['▶ 加送的短片','https://youtube.com/shorts/p06HTamQKeM'],['加送的 Blog','https://platypus.tw/acerpurev3/'],['▶ 近期：伊萊克斯咖啡機','https://youtu.be/PLxlTGDvaOw']]},
 {id:'short',m:'energy',name:'情境短影音',price:'15,000',unit:'未稅',card:'60～90 秒，直接打痛點。',
  tag:'60～90 秒，直接打痛點。',
- pts:['情境切入，不拖前搖','上架 YouTube・Facebook・Instagram・Threads','贈 2 個月全授權'],
+ pts:['情境切入，不拖前搖','上架 YouTube・FB・IG・Threads・Dcard・TikTok・X','贈 2 個月全授權'],
  ex:['short'],
  links:[['▶ 範例短片','https://youtube.com/shorts/TEo403C7jw4'],['▶ 劇情短片 84 萬觀看','https://youtube.com/shorts/RZaSmcoeZ7A']]},
 {id:'blog',m:'note',name:'部落格文章',price:'8,000',unit:'未稅',card:'文字留得久，Google 和 AI 都找得到你。',
@@ -398,9 +398,9 @@ document.getElementById('plancards').innerHTML=SVC.map(s=>`<a class="plan${s.id=
 
 const GIFT=`<div class="gift"><img class="gm" src="img/m/gift.webp" alt=""><div class="gh">付一支的錢，<em>多拿兩樣</em></div>
 <div class="gg"><div class="gi paid"><span class="gt">你付費</span><b>開箱長片</b><small>YouTube・Facebook</small></div><div class="plus">＋</div>
-<div class="gi"><span class="gt">免費送</span><b>精華短片</b><small>YouTube Shorts・FB・IG・Threads</small></div><div class="plus">＋</div>
+<div class="gi"><span class="gt">免費送</span><b>精華短片</b><small>YT Shorts・FB・IG・Threads・Dcard・TikTok・X</small></div><div class="plus">＋</div>
 <div class="gi"><span class="gt">免費送</span><b>SEO 部落格</b><small>platypus.tw＋導購按鈕</small></div></div>
-<p class="gn">＝ 7 個曝光，全部包含在 30,000 內</p></div>`;
+<p class="gn">＝ 10 個曝光，全部包含在 30,000 內</p></div>`;
 const ADDON=`<div class="addon"><img class="am" src="img/m/hi.webp" alt=""><h3>加購：多國語言版本<span class="new"><span class="yr">2027</span> 新</span></h3>
 <p style="margin:8px 0 0">做好的開箱長片，口白・字幕・字卡全部換成外語，直接進海外市場。</p>
 <table style="margin-top:8px"><tbody><tr><td>第 1 種語言</td><td class="r">3,000</td></tr><tr><td>每多 1 種語言</td><td class="r">+1,000</td></tr><tr><td><b>買斷永久授權</b></td><td class="r"><b>送 2 種語言</b></td></tr></tbody></table>
